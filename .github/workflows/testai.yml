@@ -19,8 +19,8 @@ jobs:
         run: ./kainos-testas.sh
         working-directory: failai
   diegimas: 
-    needs: [bash-testai, kaino-testai]
+    needs: [bash-testai, kainos-testai]
     runs-on: ubuntu-latest
     steps: 
-      - run: echo "Diegiams atliktas" 
+      - run: echo "Diegimsa atliktas" 
 
